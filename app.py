@@ -13,7 +13,7 @@ app.config['UPLOAD_FOLDER'] = 'uploads'
 app.config['MAX_CONTENT_LENGTH'] = 16 * 1024 * 1024  # 16MB max file size
 
 # Gemini API configuration
-GEMINI_API_KEY = "AIzaSyCOFOoppNQRakvBcKyKmWHEHpMBPODi9s4"
+GEMINI_API_KEY = "your_api_key"
 GEMINI_API_URL = f"https://generativelanguage.googleapis.com/v1/models/gemini-1.5-flash:generateContent?key={GEMINI_API_KEY}"
 
 # Ensure upload folder exists
